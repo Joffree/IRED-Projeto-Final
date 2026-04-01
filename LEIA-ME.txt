@@ -1,0 +1,23 @@
+LEIA-ME - Créditos de modelos 3D
+
+Por favor preencha as informações abaixo com o link, licença e autor dos modelos 3D usados neste projeto.
+
+Modelos usados (caminho no projeto):
+- public/models/zumbi.glb  -> Link: __________________ | Licença: ______________ | Autor: ______________
+- public/models/zumbi02.glb -> Link: __________________ | Licença: ______________ | Autor: ______________
+- public/models/zumbi03.glb -> Link: __________________ | Licença: ______________ | Autor: ______________
+- public/models/gun_fps.glb -> Link: __________________ | Licença: ______________ | Autor: ______________
+
+Instruções / checklist rápido para créditos:
+- Verifique se cada modelo é "Downloadable" na página fonte (ex.: Sketchfab).
+- Anote a licença (ex.: Creative Commons - CC-BY, CC0) e se permite uso para projetos.
+- Se o modelo foi modificado (remodelado, retexturizado, animado), descreva as alterações.
+- Se usou Mixamo ou outro serviço para animação, coloque o link e a licença correspondente.
+
+Preenchimento e responsável:
+- Nome do responsável: __________________
+- Data: __________________
+
+Observações:
+- Mantenha este arquivo dentro da pasta do projeto para cumprir requisitos de crédito.
+- Se preferir, forneça os links e eu posso preencher para você (posso tentar localizar as origens automaticamente).
